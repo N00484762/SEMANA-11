@@ -1,0 +1,7 @@
+C:\Users\rtues\Documents\EJERCICIO 1 C# SEM11\EJERCICIO 1 C# SEM11\bin\Debug\EJERCICIO 1 C# SEM11.exe.config
+C:\Users\rtues\Documents\EJERCICIO 1 C# SEM11\EJERCICIO 1 C# SEM11\bin\Debug\EJERCICIO 1 C# SEM11.exe
+C:\Users\rtues\Documents\EJERCICIO 1 C# SEM11\EJERCICIO 1 C# SEM11\bin\Debug\EJERCICIO 1 C# SEM11.pdb
+C:\Users\rtues\Documents\EJERCICIO 1 C# SEM11\EJERCICIO 1 C# SEM11\obj\Debug\EJERCICIO 1 C# SEM11.csproj.AssemblyReference.cache
+C:\Users\rtues\Documents\EJERCICIO 1 C# SEM11\EJERCICIO 1 C# SEM11\obj\Debug\EJERCICIO 1 C# SEM11.csproj.CoreCompileInputs.cache
+C:\Users\rtues\Documents\EJERCICIO 1 C# SEM11\EJERCICIO 1 C# SEM11\obj\Debug\EJERCICIO 1 C# SEM11.exe
+C:\Users\rtues\Documents\EJERCICIO 1 C# SEM11\EJERCICIO 1 C# SEM11\obj\Debug\EJERCICIO 1 C# SEM11.pdb
